@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySpace</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0edff;
+            margin: 0;
+            color: rgb(255, 12, 215);
+        }
+        header {
+            background: #7058d8;
+            color: azure;
+            text-align: center;
+            padding: 25px;
+        }
+        .container {
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+        input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button:hover {
+            background: #503bb5;
+        }
+        .task {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .task span {
+            overflow-wrap: anywhere;
+        }
+        .done {
+            text-decoration: line-through;
+            color: gray;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+            }
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+            #taskInput {
+                width: 90%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>StudySpace</h1>
+        <p>Мой помощник в учебе</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>Добро пожаловать</h2>
+            <p>Здесь можно записывать учебные задания и отмечать выполненные</p>
+        </div>
+        <div class="card stats">
+            <div>
+                <h2 id="total">0</h2>
+                <p>Всего задач</p>
+            </div>
+            <div>
+                <h2 id="done">0</h2>
+                <p>Выполнено</p>
+            </div>
+        </div>
+        <div class="card">
+            <h2>Мои задания</h2>
+            <input id="taskInput" type="text" placeholder="Введите задание">
+            <button onclick="addTask()">Добавить</button>
+            <div id="taskList"></div>
+        </div>
+        <footer>
+            <p>StudySpace 2026</p>
+        </footer>
+        </script>
+    </div>
+</body>
+</html>
